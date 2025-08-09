@@ -9,8 +9,7 @@
  * @returns {number} The sum of a and b
  */
 function add(a, b) {
-  // TODO: Return the sum of a and b
-  
+  return a + b;
 }
 
 /**
@@ -22,8 +21,7 @@ function add(a, b) {
  * @returns {number} The product of a and b
  */
 const multiply = (a, b) => {
-  // TODO: Return the product of a and b
-  
+  return a * b;
 };
 
 /**
@@ -34,8 +32,7 @@ const multiply = (a, b) => {
  * @returns {string} Greeting message in format "Hello, [name]!"
  */
 function greetUser(name = "Guest") {
-  // TODO: Return a greeting message using the name parameter
-  
+  return `Hello, ${name}!`;
 }
 
 /**
@@ -46,9 +43,7 @@ function greetUser(name = "Guest") {
  * @returns {number} The total price including tax
  */
 function calculateTotal(price, taxRate) {
-  // TODO: Calculate and return the total price including tax
-  // Formula: price + (price * taxRate)
-  
+  return price + (price * taxRate);
 }
 
 /**
@@ -59,9 +54,11 @@ function calculateTotal(price, taxRate) {
  * @returns {function} A function that increments and returns a counter
  */
 function createCounter() {
-  // TODO: Create a counter variable and return a function that increments it
-  // Hint: Use closure to maintain the counter state
-  
+  let count = 0;
+  return function() {
+    count += 1;
+    return count;
+  };
 }
 
 /**
@@ -73,9 +70,7 @@ function createCounter() {
  * @returns {number[]} New array with processed numbers
  */
 function processNumbers(numbers, callback) {
-  // TODO: Create a new array by applying the callback to each number
-  // Hint: Use a loop or array method like map()
-  
+  return numbers.map(callback);
 }
 
 // DO NOT MODIFY: Export functions for testing
@@ -83,7 +78,4 @@ module.exports = {
   add,
   multiply,
   greetUser,
-  calculateTotal,
-  createCounter,
-  processNumbers
-};
+  calculateTotal,}

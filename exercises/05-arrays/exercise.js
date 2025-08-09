@@ -1,14 +1,10 @@
-// Exercise 5: Arrays
-// Complete each function according to the instructions
-
 /**
  * Task 1: Create Number Array
  * Create and return an array containing the numbers 1, 2, 3, 4, 5
  * @returns {number[]} Array containing [1, 2, 3, 4, 5]
  */
 function createNumberArray() {
-  // TODO: Create and return an array with numbers 1 through 5
-  
+  return [1, 2, 3, 4, 5];
 }
 
 /**
@@ -20,9 +16,7 @@ function createNumberArray() {
  * @returns {any[]} New array with element added to the end
  */
 function addToEnd(array, element) {
-  // TODO: Create a new array with the element added to the end
-  // Hint: Use spread operator [...array, element] or concat()
-  
+  return [...array, element]; // or array.concat(element)
 }
 
 /**
@@ -33,9 +27,7 @@ function addToEnd(array, element) {
  * @returns {any} The first element of the array
  */
 function removeFromStart(array) {
-  // TODO: Return the first element of the array
-  // Hint: Use array[0] or array indexing
-  
+  return array[0];
 }
 
 /**
@@ -45,9 +37,7 @@ function removeFromStart(array) {
  * @returns {number} The largest number in the array
  */
 function findLargest(numbers) {
-  // TODO: Find and return the largest number
-  // Hint: Use Math.max() with spread operator or a loop
-  
+  return Math.max(...numbers);
 }
 
 /**
@@ -57,9 +47,7 @@ function findLargest(numbers) {
  * @returns {number[]} New array containing only even numbers
  */
 function filterEvenNumbers(numbers) {
-  // TODO: Filter the array to only include even numbers
-  // Hint: Use filter() method and modulo operator (%)
-  
+  return numbers.filter(num => num % 2 === 0);
 }
 
 /**
@@ -69,9 +57,7 @@ function filterEvenNumbers(numbers) {
  * @returns {number} The sum of all numbers
  */
 function sumArray(numbers) {
-  // TODO: Calculate the sum of all numbers in the array
-  // Hint: Use reduce() method or a loop
-  
+  return numbers.reduce((sum, num) => sum + num, 0);
 }
 
 // DO NOT MODIFY: Export functions for testing
